@@ -1,0 +1,26 @@
+{
+  "jobs": [
+    {
+      "id": "A · 信封",
+      "text": "信封里是 NjY2YzYxNjc3YjY2NmY2YzZjNmY3NzVmNzQ2ODY1NWY2Mjc5NzQ2NTczN2Q="
+    },
+    {
+      "id": "B · 包中包",
+      "files": [
+        "parcel.zip"
+      ]
+    },
+    {
+      "id": "C · 晨光",
+      "files": [
+        "dawn.png"
+      ]
+    },
+    {
+      "id": "D · 迟到的明信片",
+      "files": [
+        "post.pcapng"
+      ]
+    }
+  ]
+}

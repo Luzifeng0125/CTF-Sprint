@@ -1,0 +1,4 @@
+interface:
+  display_name: "CTF Sprint · 离线训练"
+  short_description: "并行分析一到四道本地 CTF 训练题，返回候选 flag 和可复核的出处"
+  default_prompt: "用 $ctf-sprint 并行分析这批离线训练题，先给候选 flag，再附证据。"
